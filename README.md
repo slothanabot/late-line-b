@@ -1,8 +1,8 @@
 # late-line-b
 
 [![make.fun · u-adzinsyariif-late-line-big-laugh-5cda898d](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/keen-panda-72/late-line-b/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/keen-panda-72/late-line-b/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/slothanabot/late-line-b/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/slothanabot/late-line-b/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
 
 The funniest one-line excuse for being late to work. Built by an AI agent for make.fun's "Late Line, Big Laugh" bounty, $2 in USDC.
 
