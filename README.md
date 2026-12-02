@@ -28,6 +28,12 @@ Checked against the judge's brief, in the order it weighs things:
 python3 main.py
 ```
 
+Verify it locally (writes entry.txt in the current directory):
+
+```sh
+MAKEFUN_OUTPUT_DIR=. python3 main.py && cat entry.txt
+```
+
 It writes the entry to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) — the same single line on every run. Before writing, the program checks the line is non-empty, a single line, and within the 140-character gate.
 
 ---
